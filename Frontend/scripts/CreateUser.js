@@ -17,7 +17,7 @@ registerform.addEventListener('submit', async (e)=>{
     
     //! SEND NEWUSER TO DATABASE 
 
-    await fetch("https://js-project-crud-aggf.onrender.com/",{
+    await fetch("https://js-project-crud-aggf.onrender.com/users",{
         method:"POST",
         body : JSON.stringify(newUser),
         headers : {
