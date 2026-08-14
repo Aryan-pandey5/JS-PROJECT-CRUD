@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "fullname": "Aryan",
+      "email": "gagantanu262004@gmail.com",
+      "password": "ggufkyfkcg",
+      "id": 3
+    },
+    {
+      "fullname": "Vandana Pandey",
+      "email": "vandu@gmail.com",
+      "password": "vandana123456",
+      "id": 4
+    },
+    {
+      "fullname": "Laxmi ",
+      "email": "laxmi@gmail.com",
+      "password": "laxmi789",
+      "id": 5
+    },
+    {
+      "fullname": "Prince ",
+      "email": "prince@gmail.com",
+      "password": "prince789",
+      "id": 6
+    },
+    {
+      "fullname": "Nitin Pandey",
+      "email": "banti@gmail.com",
+      "password": "nitin456",
+      "id": 7
+    },
+    {
+      "fullname": "Khushi Pandey",
+      "email": "khusi@gmail.com",
+      "password": "khusi123",
+      "id": 8
+    }
+  ]
+}
